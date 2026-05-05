@@ -1,5 +1,7 @@
 # Vehicle Rental System (Java OOP + Swing GUI)
 
+**Developed by Jyothi**
+
 A complete, Object-Oriented Java application that provides a full graphical user interface for a vehicle rental service.
 
 ## Features
