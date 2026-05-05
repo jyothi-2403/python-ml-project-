@@ -1,6 +1,6 @@
 # Vehicle Rental System (Java OOP + Swing GUI)
 
-**Developed by Jyothi**
+
 
 A complete, Object-Oriented Java application that provides a full graphical user interface for a vehicle rental service.
 
@@ -40,3 +40,6 @@ A complete, Object-Oriented Java application that provides a full graphical user
 
 ## Error Handling
 The application safely handles invalid inputs (e.g. text instead of numbers) using Java's robust `try-catch` exception handling system, ensuring the program does not crash during runtime.
+
+---
+**Developed by Jyothi**
